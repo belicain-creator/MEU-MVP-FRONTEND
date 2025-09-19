@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Receitas de Sobremesa - SPA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Receitas de Sobremesa</h1>
+  </header>
+
+  <main id="app">
+    <section id="form-section">
+      <h2>Nova Receita</h2>
+      <form id="recipe-form">
+        <label>Título<br><input id="titulo" required></label><br>
+        <label>Ingredientes (linha única)<br><textarea id="ingredientes"></textarea></label><br>
+        <label>Modo de Preparo<br><textarea id="modo"></textarea></label><br>
+        <label>Porções<br><input id="porcoes" type="number" min="1"></label><br>
+        <button type="submit">Salvar</button>
+      </form>
+    </section>
+
+    <section id="list-section">
+      <h2>Receitas</h2>
+      <div id="receitas-container"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Abra este arquivo diretamente no navegador. Certifique-se de que a API backend esteja rodando em <code>http://127.0.0.1:5000</code>.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
